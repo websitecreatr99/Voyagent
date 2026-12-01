@@ -71,6 +71,8 @@ Present the **draft** in this order: a short summary, the flights, the stay, the
 
 **Do not write the final plan until the traveller replies.** If they ask for changes, redo only the affected specialist steps and show the updated draft.
 
+If the traveller explicitly asks to skip review, go straight to the final plan and say that review was skipped.
+
 ## Step 8 — Final plan
 
 Once the traveller approves, or after you apply their feedback, write the final, polished plan:
