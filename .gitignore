@@ -31,3 +31,4 @@ crash.log
 Thumbs.db
 *.backend.hcl
 !*.backend.hcl.example
+skills/*.zip
